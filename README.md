@@ -12,6 +12,7 @@
 | [0035-search-insert-position](https://github.com/chamanavyshnavisri/leetcode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/chamanavyshnavisri/leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/chamanavyshnavisri/leetcode/tree/master/0049-group-anagrams) |
+| [0054-spiral-matrix](https://github.com/chamanavyshnavisri/leetcode/tree/master/0054-spiral-matrix) |
 | [0128-longest-consecutive-sequence](https://github.com/chamanavyshnavisri/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/chamanavyshnavisri/leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/chamanavyshnavisri/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -290,6 +291,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/chamanavyshnavisri/leetcode/tree/master/0054-spiral-matrix) |
 | [0682-baseball-game](https://github.com/chamanavyshnavisri/leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/chamanavyshnavisri/leetcode/tree/master/0844-backspace-string-compare) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/chamanavyshnavisri/leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -400,4 +402,8 @@
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/chamanavyshnavisri/leetcode/tree/master/0796-rotate-string) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/chamanavyshnavisri/leetcode/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
