@@ -9,7 +9,7 @@ class Solution:
         self.diameter=0
         def height(root):
             if not root:
-                return 0
+               return 0
             l=height(root.left)
             r=height(root.right)
             self.diameter=max(self.diameter,l+r)
